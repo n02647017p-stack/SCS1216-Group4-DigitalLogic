@@ -2,6 +2,7 @@
 - expression parser and truth-table code :
 - Artwell Chinyamakobvu
 - Makwelo Mayibongwe
+- Sibusiso Ncube
 
   
 - simplifier check and Logisim circuit :
