@@ -1,0 +1,63 @@
+number = input("Start ZINARA Toll Gate Management System? (yes/no): ")
+print("Zinara Toll Gate Management System")
+while number.lower() == "yes":
+
+ print("Welcome to the Zinara Toll Gate Management System. Please select an option:")
+ print("Civilian_____________________________________")
+ print("1. Register a new vehicle")
+ print("2. Pay toll for a vehicle")
+ print("3. View toll payment history")
+ print("Staff_____________________________________")
+ print("4. Login as staff")
+ choice = input("Enter your choice (1-4): ")
+ if choice == "1":
+     # this is where l should have a CSV object to register into the CSV file, but for now, I will just print the details entered by the user
+    print("Registering a new vehicle...")
+    print("Please enter the following details:")
+    plate_number = input("Plate number: ")
+    owner_name = input("Owner name: ")
+    phone_number = input("Phone number: ")
+    print(f"Vehicle with plate number {plate_number} registered successfully for owner {owner_name}.")
+    # Code to register a new vehicle goes here
+ elif choice == "2":
+    # this is where l should have a CSV object to pay toll into the CSV file, but for now, I will just print the details entered by the user
+    print("Paying toll for a vehicle...")
+    # Code to pay toll for a vehicle goes here
+    print("Please enter the following details:")
+    plate_number = input("Plate number: ")
+    payment_amount = input("Payment amount: ")
+    print(f"Toll payment of {payment_amount} for vehicle with plate number {plate_number} processed successfully.") 
+ elif choice == "3":
+    # this is where l should have a CSV object to view toll payment history from the CSV file, but for now, I will just print the details entered by the user
+    print("Viewing toll payment history...")
+    # Code to view toll payment history goes here
+    print("Please enter the following details:")
+    plate_number = input("Plate number: ")
+    print(f"Toll payment history for vehicle with plate number {plate_number}:")
+    print("Date: 2023-01-01, Amount: $5.00")
+    print("Date: 2023-01-15, Amount: $5.00")
+ elif choice == "4":
+    # this is where l should have a CSV object to login as staff from the CSV file, but for now, I will just print the details entered by the user
+    print("Logging in as staff...")
+    # Code to login as staff goes here
+    password = input("Enter staff password: ")
+    if password == "staff123":
+        print("Staff login successful.")
+        print("Please select an option:")
+        print("1. View all registered vehicles")
+        print("2. View all toll payments")
+        staff_choice = input("Enter your choice (1-2): ")
+        if staff_choice == "1":
+            print("Viewing all registered vehicles...")
+            # Code to view all registered vehicles goes here
+            print("Vehicle 1: Plate number ABC123, Owner: John Doe, Phone: 123-456-7890")
+            print("Vehicle 2: Plate number XYZ789, Owner: Jane Smith, Phone: 987-654-3210")
+        elif staff_choice == "2":
+            print("Viewing all toll payments...")
+            # Code to view all toll payments goes here
+            print("Payment 1: Plate number ABC123, Date: 2023-01-01, Amount: $5.00")
+            print("Payment 2: Plate number XYZ789, Date: 2023-01-15, Amount: $5.00")
+        else:
+            print("Invalid choice. Please try again.")
+
+    number = input("Keep running ZINARA Toll Gate Management System? (yes/no): ")
